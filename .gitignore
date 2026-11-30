@@ -1,0 +1,6 @@
+obj/
+*.o
+*.d
+ircserv
+.DS_Store
+.vscode/
